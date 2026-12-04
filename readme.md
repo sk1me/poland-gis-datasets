@@ -15,6 +15,8 @@ https://www.envirosolutions.pl/en/otwarte-dane.html
 https://opendata.geoportal.gov.pl/prg/adresy/PRG-punkty_adresowe.zip
 - Head Office of Geodesy and Cartography (GUGiK)  - Administrative boundaries, special borders, address points divided to voivodeships - various size<br />
 http://www.gugik.gov.pl/pzgik/dane-bez-oplat/dane-z-panstwowego-rejestru-granic-i-powierzchni-jednostek-podzialow-terytorialnych-kraju-prg
+- Hapstown - Warsaw's 18 districts and 217 neighbourhoods (osiedla): boundaries, median flat price per m² from RCN (GUGiK), population, OSM counts - GeoJSON, CSV - ~250 KB<br />
+https://github.com/zeshutmax/warsaw-district-data
 
 ## Geology Datasets
 #### Vector Datasets (SHP, GeoJSON and other)
